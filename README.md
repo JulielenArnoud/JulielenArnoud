@@ -11,10 +11,14 @@
 
 ## 💻 About Me
 
+<img src="./assets/pixel-me.svg" align="right" width="140" alt="Pixel art of Julielen" />
+
 🎓 Software Engineering student at Unipampa  
 ☁️ Exploring cloud infrastructure and AWS services  
 🚀 Interested in agile methodologies, software development, and project management  
 📚 Focused on continuous learning and hands-on experience
+
+<br clear="right" />
 
 ---
 
@@ -22,10 +26,25 @@
 
 <div align="center">
 
-  <img
-    src="https://skillicons.dev/icons?i=py,js,vue,ts,html,css,react,nodejs,mysql,postgres,aws,linux,git,github,postman,cypress,vscode,idea&perline=18"
-    alt="Technologies and tools"
-  />
+  <img height="26" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img height="26" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img height="26" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img height="26" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img height="26" src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS" />
+  <img height="26" src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+  <img height="26" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img height="26" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img height="26" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <br />
+  <img height="26" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img height="26" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logoColor=white" alt="AWS" />
+  <img height="26" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img height="26" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img height="26" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img height="26" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img height="26" src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=69D3A7" alt="Cypress" />
+  <img height="26" src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code" />
+  <img height="26" src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
 
 </div>
 
