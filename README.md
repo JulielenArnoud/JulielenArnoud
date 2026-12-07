@@ -51,6 +51,19 @@
 
 ---
 
+<h2>📊 3D Contributions</h2>
+
+<div align="center">
+
+  <img
+    src="./profile-3d-contrib/profile-night-rainbow.svg"
+    alt="3D contribution graph"
+  />
+
+</div>
+
+---
+
 <div align="center">
 
 > *"Sometimes, the elegant implementation is a function. Not a method. Not a class. Not a framework. Just a function."*  
