@@ -70,31 +70,13 @@
 
 ---
 
-<h2>📊 3D Contributions</h2>
+<h2>🔥 GitHub Streak</h2>
 
 <div align="center">
-
-  <img
-    src="./profile-3d-contrib/profile-night-rainbow.svg"
-    alt="3D contribution graph"
-  />
 
   <img
     src="https://streak-stats.demolab.com?user=JulielenArnoud&theme=dark&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353"
     alt="GitHub Streak"
-  />
-
-</div>
-
----
-
-<h2>🏆 Achievements</h2>
-
-<div align="center">
-
-  <img
-    src="./metrics.achievements.svg"
-    alt="GitHub Achievements"
   />
 
 </div>
