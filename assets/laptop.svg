@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Tela -->
+  <rect x="10" y="12" width="44" height="30" rx="3" fill="#8A9096"></rect>
+  <rect x="14" y="16" width="36" height="22" fill="#1F2328"></rect>
+
+  <!-- Linhas de código sendo digitadas uma após a outra, em ciclo -->
+  <rect x="17" y="20" width="0" height="3" fill="#39D353">
+    <animate attributeName="width" dur="4s" repeatCount="indefinite" values="0;14;14;0" keyTimes="0;0.2;0.9;1" />
+  </rect>
+  <rect x="21" y="25" width="0" height="3" fill="#FFD43B">
+    <animate attributeName="width" dur="4s" repeatCount="indefinite" values="0;0;18;18;0" keyTimes="0;0.2;0.45;0.9;1" />
+  </rect>
+  <rect x="17" y="30" width="0" height="3" fill="#39D353">
+    <animate attributeName="width" dur="4s" repeatCount="indefinite" values="0;0;10;10;0" keyTimes="0;0.45;0.65;0.9;1" />
+  </rect>
+
+  <!-- Cursor piscando no fim da última linha -->
+  <rect x="29" y="30" width="3" height="3" fill="#E8F8EA">
+    <animate attributeName="opacity" dur="0.8s" repeatCount="indefinite" values="1;0" calcMode="discrete" />
+  </rect>
+
+  <!-- Base -->
+  <rect x="4" y="44" width="56" height="5" rx="2" fill="#6E747A"></rect>
+  <rect x="27" y="44" width="10" height="2" fill="#555B61"></rect>
+</svg>
