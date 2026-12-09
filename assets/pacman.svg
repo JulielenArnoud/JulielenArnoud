@@ -1,21 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <defs>
-    <mask id="pacman-mouth">
-      <rect width="64" height="64" fill="white"></rect>
-      <!-- A boca alterna entre aberta e fechada animando os vértices do triângulo -->
-      <polygon points="32,32 64,14 64,50" fill="black">
-        <animate
-          attributeName="points"
-          dur="0.4s"
-          repeatCount="indefinite"
-          values="32,32 64,14 64,50; 32,32 64,32 64,32; 32,32 64,14 64,50"
-        />
-      </polygon>
-    </mask>
-  </defs>
-
   <!-- A bolinha fica atrás do corpo, então some quando a boca fecha -->
   <circle cx="50" cy="32" r="4" fill="#FFB897"></circle>
-  <circle cx="32" cy="32" r="28" fill="#FFD43B" mask="url(#pacman-mouth)"></circle>
-  <circle cx="32" cy="18" r="3.5" fill="#1F2328"></circle>
+
+  <!-- A boca abre e fecha girando as duas metades do corpo em sentidos opostos -->
+  <g>
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      dur="0.4s"
+      repeatCount="indefinite"
+      values="-30 32 32; 0 32 32; -30 32 32"
+    />
+    <path d="M32 32 L60 32 A28 28 0 0 0 4 32 Z" fill="#FFD43B"></path>
+    <circle cx="32" cy="18" r="3.5" fill="#1F2328"></circle>
+  </g>
+  <g>
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      dur="0.4s"
+      repeatCount="indefinite"
+      values="30 32 32; 0 32 32; 30 32 32"
+    />
+    <path d="M32 32 L60 32 A28 28 0 0 1 4 32 Z" fill="#FFD43B"></path>
+  </g>
 </svg>
